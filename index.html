@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VinCode Open VIN Decoder, WMI Dataset &amp; 2026 Copart/IAAI Fee Reference</title>
+<meta name="description" content="Free 49 CFR 565 VIN reference, NHTSA vPIC verified WMI dataset (35 makes), 32-state salvage title rules, 2026 Copart &amp; IAAI buyer fee tables, and VinCode public MCP server documentation.">
+<link rel="canonical" href="https://alik472.github.io/vincode-vin-reference/">
+<style>
+  :root { --bg:#0b1020; --card:#131a2e; --border:#24304d; --text:#eef2ff; --muted:#9fb0d0; --accent:#38bdf8; --green:#34d399; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+  .wrap { max-width:960px; margin:0 auto; padding:40px 20px 72px; }
+  h1 { font-size:2rem; line-height:1.2; margin:0 0 12px; }
+  .lead { color:var(--muted); font-size:1.05rem; margin:0 0 28px; }
+  .cta-row { display:flex; flex-wrap:wrap; gap:12px; margin-bottom:36px; }
+  .btn { display:inline-block; padding:11px 18px; border-radius:8px; text-decoration:none; font-weight:600; font-size:0.95rem; }
+  .btn-primary { background:var(--accent); color:#061220; }
+  .btn-secondary { background:var(--card); color:var(--text); border:1px solid var(--border); }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:16px; margin-bottom:36px; }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:20px; }
+  .card h2 { margin:0 0 8px; font-size:1.1rem; color:#fff; }
+  .card p { margin:0 0 12px; color:var(--muted); font-size:0.93rem; }
+  .card a { color:var(--accent); text-decoration:none; font-weight:600; font-size:0.92rem; }
+  .card a:hover { text-decoration:underline; }
+  pre { background:#070b15; border:1px solid var(--border); padding:16px; border-radius:10px; overflow-x:auto; font-size:0.86rem; color:#cbd5e1; }
+  footer { margin-top:44px; padding-top:20px; border-top:1px solid var(--border); color:var(--muted); font-size:0.88rem; }
+  footer a { color:var(--accent); text-decoration:none; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>VinCode Open VIN, WMI &amp; Auction Fee Reference</h1>
+  <p class="lead">Citation-backed 49 CFR 565 VIN data, 195 NHTSA-verified WMI codes across 35 makes, 32-state salvage title rules, 2026 Copart &amp; IAAI fee tables, and public MCP server documentation.</p>
+  <div class="cta-row">
+    <a class="btn btn-primary" href="https://www.vincode.app/vin-decoder">Free VIN Decoder</a>
+    <a class="btn btn-secondary" href="https://www.vincode.app/copart-fees-calculator">Copart Fees Calculator</a>
+    <a class="btn btn-secondary" href="https://www.vincode.app/iaai-fees-calculator">IAAI Fees Calculator</a>
+    <a class="btn btn-secondary" href="https://play.google.com/store/apps/details?id=app.vincode.calculator">Android App (Google Play)</a>
+  </div>
+  <div class="grid">
+    <div class="card">
+      <h2>Public MCP Server</h2>
+      <p>Stateless read-only MCP endpoint at <code>POST https://www.vincode.app/mcp</code> exposing Copart/IAAI fee calculators, 9-country import estimates, and offline VIN decoding.</p>
+      <a href="https://github.com/alik472/vincode-vin-reference/blob/main/docs/mcp-server.md">Read MCP Docs &rarr;</a>
+    </div>
+    <div class="card">
+      <h2>Verified WMI Dataset</h2>
+      <p>195 World Manufacturer Identifiers across 35 brands verified against NHTSA vPIC, available in Markdown and JSON.</p>
+      <a href="https://github.com/alik472/vincode-vin-reference/blob/main/docs/wmi-reference.md">Browse WMI Table &rarr;</a>
+    </div>
+    <div class="card">
+      <h2>2026 Copart &amp; IAAI Fees</h2>
+      <p>Verified 5 November 2026 buyer fee tiers, live/pre-bid fees, gate &amp; service fees, plus US export duties for 9 countries.</p>
+      <a href="https://github.com/alik472/vincode-vin-reference/blob/main/docs/copart-iaai-fees-2026.md">View 2026 Fee Tables &rarr;</a>
+    </div>
+    <div class="card">
+      <h2>32-State Salvage &amp; DMV Rules</h2>
+      <p>Official state agency VIN lookups, total-loss salvage percentages, rebuilt inspections, and statute citations.</p>
+      <a href="https://github.com/alik472/vincode-vin-reference/blob/main/docs/state-vin-checks.md">Compare 32 States &rarr;</a>
+    </div>
+    <div class="card">
+      <h2>17-Digit VIN Year Chart</h2>
+      <p>Complete 1980–2039 model year code table, position 7 cycle rule, and 49 CFR 565.15(c) check-digit validator script.</p>
+      <a href="https://github.com/alik472/vincode-vin-reference/blob/main/docs/vin-year-chart-and-check-digit.md">Open Year Chart &rarr;</a>
+    </div>
+    <div class="card">
+      <h2>Downloadable PDF Checklists</h2>
+      <p>Print-ready reference PDFs for auction pre-bid VIN checks, 17-digit decoding, and free vs. paid history reports.</p>
+      <a href="https://github.com/alik472/vincode-vin-reference/tree/main/pdfs">Download PDFs &rarr;</a>
+    </div>
+  </div>
+  <h2>Quick MCP Test (JSON-RPC 2.0)</h2>
+  <pre>curl -sS -X POST https://www.vincode.app/mcp \
+  -H "Content-Type: application/json" \
+  -d '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"decode_vin","arguments":{"vin":"1FA6P8CF9H5300001"}}}'</pre>
+  <footer>
+    Maintained by <a href="https://www.vincode.app/">VinCode</a> (Solo Soft Ltd) · <a href="https://www.vincode.app/sample-report">Sample Report</a> · <a href="https://www.vincode.app/carfax-alternative">CARFAX Alternative</a> · <a href="https://github.com/alik472/vincode-vin-reference">GitHub Repository</a>
+  </footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,1249 @@
+{
+  "source": "Verified against NHTSA vPIC DecodeWMI",
+  "canonical_tool": "https://www.vincode.app/vin-decoder",
+  "mcp_endpoint": "https://www.vincode.app/mcp",
+  "makes_count": 35,
+  "wmi_count": 195,
+  "wmi": {
+    "ford": [
+      {
+        "wmi": "1FA",
+        "manufacturer": "Ford Motor Company",
+        "type": "Cars",
+        "country": "United States"
+      },
+      {
+        "wmi": "1FB",
+        "manufacturer": "Ford Motor Company",
+        "type": "Buses",
+        "country": "United States"
+      },
+      {
+        "wmi": "1FC",
+        "manufacturer": "Ford Motor Company",
+        "type": "Chassis cabs & incomplete",
+        "country": "United States"
+      },
+      {
+        "wmi": "1FD",
+        "manufacturer": "Ford Motor Company",
+        "type": "Chassis cabs & incomplete",
+        "country": "United States"
+      },
+      {
+        "wmi": "1FM",
+        "manufacturer": "Ford Motor Company",
+        "type": "SUVs, vans & crossovers",
+        "country": "United States"
+      },
+      {
+        "wmi": "1FT",
+        "manufacturer": "Ford Motor Company",
+        "type": "Trucks",
+        "country": "United States"
+      },
+      {
+        "wmi": "2FA",
+        "manufacturer": "Ford Motor Company of Canada, Ltd.",
+        "type": "Cars",
+        "country": "Canada"
+      },
+      {
+        "wmi": "2FM",
+        "manufacturer": "Ford Motor Company of Canada, Ltd.",
+        "type": "SUVs, vans & crossovers",
+        "country": "Canada"
+      },
+      {
+        "wmi": "2FT",
+        "manufacturer": "Ford Motor Company of Canada, Ltd.",
+        "type": "Trucks",
+        "country": "Canada"
+      },
+      {
+        "wmi": "3FA",
+        "manufacturer": "Ford Motor Company, Mexico",
+        "type": "Cars",
+        "country": "Mexico"
+      },
+      {
+        "wmi": "3FE",
+        "manufacturer": "Ford Motor Company, Mexico",
+        "type": "Chassis cabs & incomplete",
+        "country": "Mexico"
+      },
+      {
+        "wmi": "3FM",
+        "manufacturer": "Ford Motor Company, Mexico",
+        "type": "SUVs, vans & crossovers",
+        "country": "Mexico"
+      },
+      {
+        "wmi": "3FT",
+        "manufacturer": "Ford Motor Company, Mexico",
+        "type": "Trucks",
+        "country": "Mexico"
+      },
+      {
+        "wmi": "MAJ",
+        "manufacturer": "Ford India Ltd",
+        "type": "SUVs, vans & crossovers",
+        "country": "India"
+      },
+      {
+        "wmi": "NM0",
+        "manufacturer": "Ford Otomotiv Sanayi A.S., Turkey",
+        "type": "Trucks",
+        "country": "Turkey"
+      },
+      {
+        "wmi": "WF0",
+        "manufacturer": "Ford Werke AG",
+        "type": "Cars",
+        "country": "Germany"
+      }
+    ],
+    "chevrolet": [
+      {
+        "wmi": "1G1",
+        "manufacturer": "General Motors LLC",
+        "type": "Cars",
+        "country": "United States"
+      },
+      {
+        "wmi": "1GB",
+        "manufacturer": "General Motors LLC",
+        "type": "Chassis cabs & incomplete",
+        "country": "United States"
+      },
+      {
+        "wmi": "1GC",
+        "manufacturer": "General Motors LLC",
+        "type": "Trucks",
+        "country": "United States"
+      },
+      {
+        "wmi": "1GN",
+        "manufacturer": "General Motors LLC",
+        "type": "SUVs, vans & crossovers",
+        "country": "United States"
+      },
+      {
+        "wmi": "2G1",
+        "manufacturer": "General Motors LLC",
+        "type": "Cars",
+        "country": "Canada"
+      },
+      {
+        "wmi": "2GC",
+        "manufacturer": "General Motors LLC",
+        "type": "Trucks",
+        "country": "Canada"
+      },
+      {
+        "wmi": "2GN",
+        "manufacturer": "General Motors LLC",
+        "type": "SUVs, vans & crossovers",
+        "country": "Canada"
+      },
+      {
+        "wmi": "3G1",
+        "manufacturer": "General Motors LLC",
+        "type": "Cars",
+        "country": "Mexico"
+      },
+      {
+        "wmi": "3GC",
+        "manufacturer": "General Motors LLC",
+        "type": "Trucks",
+        "country": "Mexico"
+      },
+      {
+        "wmi": "3GN",
+        "manufacturer": "General Motors LLC",
+        "type": "SUVs, vans & crossovers",
+        "country": "Mexico"
+      },
+      {
+        "wmi": "KL1",
+        "manufacturer": "General Motors LLC",
+        "type": "Cars",
+        "country": "South Korea"
+      },
+      {
+        "wmi": "KL7",
+        "manufacturer": "General Motors LLC",
+        "type": "SUVs, vans & crossovers",
+        "country": "South Korea"
+      },
+      {
+        "wmi": "KL8",
+        "manufacturer": "General Motors LLC",
+        "type": "Cars",
+        "country": "South Korea"
+      }
+    ],
+    "gmc": [
+      {
+        "wmi": "1GD",
+        "manufacturer": "General Motors LLC",
+        "type": "Chassis cabs & incomplete",
+        "country": "United States"
+      },
+      {
+        "wmi": "1GK",
+        "manufacturer": "General Motors LLC",
+        "type": "SUVs, vans & crossovers",
+        "country": "United States"
+      },
+      {
+        "wmi": "1GT",
+        "manufacturer": "General Motors LLC",
+        "type": "Trucks",
+        "country": "United States"
+      },
+      {
+        "wmi": "2GK",
+        "manufacturer": "General Motors LLC",
+        "type": "SUVs, vans & crossovers",
+        "country": "Canada"
+      },
+      {
+        "wmi": "2GT",
+        "manufacturer": "General Motors LLC",
+        "type": "Trucks",
+        "country": "Canada"
+      },
+      {
+        "wmi": "3GK",
+        "manufacturer": "General Motors LLC",
+        "type": "SUVs, vans & crossovers",
+        "country": "Mexico"
+      },
+      {
+        "wmi": "3GT",
+        "manufacturer": "General Motors LLC",
+        "type": "Trucks",
+        "country": "Mexico"
+      }
+    ],
+    "buick": [
+      {
+        "wmi": "LRB",
+        "manufacturer": "Shanghai General Motors Corp., Ltd.",
+        "type": "SUVs, vans & crossovers",
+        "country": "China"
+      }
+    ],
+    "toyota": [
+      {
+        "wmi": "2T1",
+        "manufacturer": "Toyota Motor Manufacturing Canada",
+        "type": "Cars",
+        "country": "Canada"
+      },
+      {
+        "wmi": "2T3",
+        "manufacturer": "Toyota Motor Manufacturing Canada",
+        "type": "SUVs, vans & crossovers",
+        "country": "Canada"
+      },
+      {
+        "wmi": "3TM",
+        "manufacturer": "Toyota Motor Mfg De Baja California S De Rl De Cv",
+        "type": "Trucks",
+        "country": "Mexico"
+      },
+      {
+        "wmi": "3TY",
+        "manufacturer": "Toyota Motor Manufacturing De Guanajuato",
+        "type": "Trucks",
+        "country": "Mexico"
+      },
+      {
+        "wmi": "4T1",
+        "manufacturer": "Toyota Motor Manufacturing, Kentucky, Inc.",
+        "type": "Cars",
+        "country": "United States"
+      },
+      {
+        "wmi": "4T3",
+        "manufacturer": "Toyota Motor Manufacturing, Kentucky, Inc.",
+        "type": "SUVs, vans & crossovers",
+        "country": "United States"
+      },
+      {
+        "wmi": "4T4",
+        "manufacturer": "Toyota Motor Manufacturing, Northern Kentucky, Inc.",
+        "type": "Cars",
+        "country": "United States"
+      },
+      {
+        "wmi": "5TD",
+        "manufacturer": "Toyota Motor Manufacturing, Indiana, Inc.",
+        "type": "SUVs, vans & crossovers",
+        "country": "United States"
+      },
+      {
+        "wmi": "5TE",
+        "manufacturer": "Toyota Motor Manufacturing, California, Inc.",
+        "type": "Trucks",
+        "country": "United States"
+      },
+      {
+        "wmi": "5TF",
+        "manufacturer": "Toyota Motor Manufacturing, Texas, Inc.",
+        "type": "Trucks",
+        "country": "United States"
+      },
+      {
+        "wmi": "7MU",
+        "manufacturer": "Mazda Toyota Manufacturing, USA, Inc.",
+        "type": "SUVs, vans & crossovers",
+        "country": "United States"
+      },
+      {
+        "wmi": "JT2",
+        "manufacturer": "Toyota Motor Corporation",
+        "type": "Cars",
+        "country": "Japan"
+      },
+      {
+        "wmi": "JT3",
+        "manufacturer": "Toyota Motor Corporation",
+        "type": "SUVs, vans & crossovers",
+        "country": "Japan"
+      },
+      {
+        "wmi": "JT4",
+        "manufacturer": "Toyota Motor Corporation",
+        "type": "Trucks",
+        "country": "Japan"
+      },
+      {
+        "wmi": "JTD",
+        "manufacturer": "Toyota Motor Corporation",
+        "type": "Cars",
+        "country": "Japan"
+      },
+      {
+        "wmi": "JTE",
+        "manufacturer": "Toyota Motor Corporation",
+        "type": "SUVs, vans & crossovers",
+        "country": "Japan"
+      },
+      {
+        "wmi": "JTK",
+        "manufacturer": "Toyota Motor North America, Inc",
+        "type": "Cars",
+        "country": "Japan"
+      },
+      {
+        "wmi": "JTL",
+        "manufacturer": "Toyota Motor Corporation",
+        "type": "SUVs, vans & crossovers",
+        "country": "Japan"
+      },
+      {
+        "wmi": "JTM",
+        "manufacturer": "Toyota Motor Corporation",
+        "type": "SUVs, vans & crossovers",
+        "country": "Japan"
+      },
+      {
+        "wmi": "JTN",
+        "manufacturer": "Toyota Motor Corporation",
+        "type": "Cars",
+        "country": "Japan"
+      }
+    ],
+    "cadillac": [
+      {
+        "wmi": "3GY",
+        "manufacturer": "General Motors LLC",
+        "type": "SUVs, vans & crossovers",
+        "country": "Mexico"
+      }
+    ],
+    "lexus": [
+      {
+        "wmi": "2T2",
+        "manufacturer": "Toyota Motor Manufacturing Canada",
+        "type": "SUVs, vans & crossovers",
+        "country": "Canada"
+      },
+      {
+        "wmi": "58A",
+        "manufacturer": "Toyota Motor Manufacturing, Kentucky, Inc.",
+        "type": "Cars",
+        "country": "United States"
+      },
+      {
+        "wmi": "JTH",
+        "manufacturer": "Toyota Motor Corporation",
+        "type": "Cars",
+        "country": "Japan"
+      },
+      {
+        "wmi": "JTJ",
+        "manufacturer": "Toyota Motor Corporation",
+        "type": "SUVs, vans & crossovers",
+        "country": "Japan"
+      }
+    ],
+    "honda": [
+      {
+        "wmi": "19X",
+        "manufacturer": "American Honda Motor Co., Inc.",
+        "type": "Cars",
+        "country": "United States"
+      },
+      {
+        "wmi": "1HG",
+        "manufacturer": "American Honda Motor Co., Inc.",
+        "type": "Cars",
+        "country": "United States"
+      },
+      {
+        "wmi": "2HG",
+        "manufacturer": "Honda of Canada Mfg., A Division of Honda Canada Inc.",
+        "type": "Cars",
+        "country": "Canada"
+      },
+      {
+        "wmi": "2HK",
+        "manufacturer": "Honda of Canada Mfg., A Division of Honda Canada Inc.",
+        "type": "SUVs, vans & crossovers",
+        "country": "Canada"
+      },
+      {
+        "wmi": "5FN",
+        "manufacturer": "American Honda Motor Co., Inc.",
+        "type": "SUVs, vans & crossovers",
+        "country": "United States"
+      },
+      {
+        "wmi": "5J6",
+        "manufacturer": "American Honda Motor Co., Inc.",
+        "type": "SUVs, vans & crossovers",
+        "country": "United States"
+      },
+      {
+        "wmi": "7FA",
+        "manufacturer": "American Honda Motor Co., Inc.",
+        "type": "SUVs, vans & crossovers",
+        "country": "United States"
+      },
+      {
+        "wmi": "JHM",
+        "manufacturer": "Honda Motor Co., Ltd.",
+        "type": "Cars",
+        "country": "Japan"
+      },
+      {
+        "wmi": "SHH",
+        "manufacturer": "Honda of The U.K. Mfg., Ltd.",
+        "type": "Cars",
+        "country": "United Kingdom"
+      }
+    ],
+    "nissan": [
+      {
+        "wmi": "1N4",
+        "manufacturer": "Nissan North America, Inc.",
+        "type": "Cars",
+        "country": "United States"
+      },
+      {
+        "wmi": "1N6",
+        "manufacturer": "Nissan North America, Inc.",
+        "type": "Trucks",
+        "country": "United States"
+      },
+      {
+        "wmi": "3N1",
+        "manufacturer": "Nissan Mexicana, S.A. De C.V.",
+        "type": "Cars",
+        "country": "Mexico"
+      },
+      {
+        "wmi": "3N6",
+        "manufacturer": "Nissan Mexicana, S.A. De C.V.",
+        "type": "Trucks",
+        "country": "Mexico"
+      },
+      {
+        "wmi": "5N1",
+        "manufacturer": "Nissan North America, Inc.",
+        "type": "SUVs, vans & crossovers",
+        "country": "United States"
+      },
+      {
+        "wmi": "JN1",
+        "manufacturer": "Nissan Motor Company, Ltd",
+        "type": "Cars",
+        "country": "Japan"
+      },
+      {
+        "wmi": "JN8",
+        "manufacturer": "Nissan Motor Company, Ltd",
+        "type": "SUVs, vans & crossovers",
+        "country": "Japan"
+      }
+    ],
+    "bmw": [
+      {
+        "wmi": "4US",
+        "manufacturer": "BMW Manufacturer Corporation / BMW North America",
+        "type": "Cars",
+        "country": "United States"
+      },
+      {
+        "wmi": "5UX",
+        "manufacturer": "BMW Manufacturer Corporation / BMW North America",
+        "type": "SUVs, vans & crossovers",
+        "country": "United States"
+      },
+      {
+        "wmi": "5YM",
+        "manufacturer": "BMW Manufacturer Corporation / BMW North America",
+        "type": "SUVs, vans & crossovers",
+        "country": "United States"
+      },
+      {
+        "wmi": "WBA",
+        "manufacturer": "BMW AG",
+        "type": "Cars",
+        "country": "Germany"
+      },
+      {
+        "wmi": "WBS",
+        "manufacturer": "BMW M GmbH",
+        "type": "Cars",
+        "country": "Germany"
+      },
+      {
+        "wmi": "WBX",
+        "manufacturer": "BMW AG",
+        "type": "SUVs, vans & crossovers",
+        "country": "Germany"
+      },
+      {
+        "wmi": "WBY",
+        "manufacturer": "BMW AG",
+        "type": "Cars",
+        "country": "Germany"
+      }
+    ],
+    "mercedes-benz": [
+      {
+        "wmi": "4JG",
+        "manufacturer": "Mercedes-Benz of North America, Inc.",
+        "type": "SUVs, vans & crossovers",
+        "country": "United States"
+      },
+      {
+        "wmi": "55S",
+        "manufacturer": "Mercedes-Benz Cars",
+        "type": "Cars",
+        "country": "United States"
+      },
+      {
+        "wmi": "W1K",
+        "manufacturer": "Mercedes-Benz Cars",
+        "type": "Cars",
+        "country": "Germany"
+      },
+      {
+        "wmi": "W1N",
+        "manufacturer": "Mercedes-Benz, AG",
+        "type": "SUVs, vans & crossovers",
+        "country": "Germany"
+      },
+      {
+        "wmi": "WDB",
+        "manufacturer": "Mercedes-Benz Cars",
+        "type": "Cars",
+        "country": "Germany"
+      },
+      {
+        "wmi": "WDC",
+        "manufacturer": "Mercedes-Benz Cars",
+        "type": "SUVs, vans & crossovers",
+        "country": "Germany"
+      },
+      {
+        "wmi": "WDD",
+        "manufacturer": "Mercedes-Benz Cars",
+        "type": "Cars",
+        "country": "Germany"
+      }
+    ],
+    "jeep": [
+      {
+        "wmi": "1C4",
+        "manufacturer": "FCA US LLC",
+        "type": "SUVs, vans & crossovers",
+        "country": "United States"
+      },
+      {
+        "wmi": "1J4",
+        "manufacturer": "FCA US LLC",
+        "type": "SUVs, vans & crossovers",
+        "country": "United States"
+      },
+      {
+        "wmi": "1J8",
+        "manufacturer": "FCA US LLC",
+        "type": "SUVs, vans & crossovers",
+        "country": "United States"
+      },
+      {
+        "wmi": "3C4",
+        "manufacturer": "Chrysler De Mexico Toluca",
+        "type": "SUVs, vans & crossovers",
+        "country": "Mexico"
+      }
+    ],
+    "dodge": [
+      {
+        "wmi": "1B3",
+        "manufacturer": "FCA US LLC",
+        "type": "Cars",
+        "country": "United States"
+      },
+      {
+        "wmi": "1C3",
+        "manufacturer": "FCA US LLC",
+        "type": "Cars",
+        "country": "United States"
+      },
+      {
+        "wmi": "1D7",
+        "manufacturer": "FCA US LLC",
+        "type": "Trucks",
+        "country": "United States"
+      },
+      {
+        "wmi": "2B3",
+        "manufacturer": "FCA Canada Inc.",
+        "type": "Cars",
+        "country": "Canada"
+      },
+      {
+        "wmi": "2C3",
+        "manufacturer": "FCA Canada Inc.",
+        "type": "Cars",
+        "country": "Canada"
+      },
+      {
+        "wmi": "2D4",
+        "manufacturer": "FCA Canada Inc.",
+        "type": "SUVs, vans & crossovers",
+        "country": "Canada"
+      },
+      {
+        "wmi": "3D7",
+        "manufacturer": "Chrysler De Mexico Toluca",
+        "type": "Trucks",
+        "country": "Mexico"
+      }
+    ],
+    "ram": [
+      {
+        "wmi": "1C6",
+        "manufacturer": "FCA US LLC",
+        "type": "Trucks",
+        "country": "United States"
+      },
+      {
+        "wmi": "3C6",
+        "manufacturer": "Chrysler De Mexico Toluca",
+        "type": "Trucks",
+        "country": "Mexico"
+      },
+      {
+        "wmi": "3C7",
+        "manufacturer": "Chrysler De Mexico Toluca",
+        "type": "Chassis cabs & incomplete",
+        "country": "Mexico"
+      }
+    ],
+    "subaru": [
+      {
+        "wmi": "4S3",
+        "manufacturer": "Subaru of America, Inc",
+        "type": "Cars",
+        "country": "United States"
+      },
+      {
+        "wmi": "4S4",
+        "manufacturer": "Subaru of America, Inc",
+        "type": "SUVs, vans & crossovers",
+        "country": "United States"
+      },
+      {
+        "wmi": "JF1",
+        "manufacturer": "Subaru Corporation",
+        "type": "Cars",
+        "country": "Japan"
+      },
+      {
+        "wmi": "JF2",
+        "manufacturer": "Subaru Corporation",
+        "type": "SUVs, vans & crossovers",
+        "country": "Japan"
+      }
+    ],
+    "tesla": [
+      {
+        "wmi": "5YJ",
+        "manufacturer": "Tesla, Inc.",
+        "type": "Cars",
+        "country": "United States"
+      },
+      {
+        "wmi": "7G2",
+        "manufacturer": "Tesla, Inc.",
+        "type": "Trucks",
+        "country": "United States"
+      },
+      {
+        "wmi": "7SA",
+        "manufacturer": "Tesla, Inc.",
+        "type": "SUVs, vans & crossovers",
+        "country": "United States"
+      }
+    ],
+    "porsche": [
+      {
+        "wmi": "WP0",
+        "manufacturer": "Dr. Ing. H.C.F. Porsche AG",
+        "type": "Cars",
+        "country": "Germany"
+      },
+      {
+        "wmi": "WP1",
+        "manufacturer": "Dr. Ing. H.C.F. Porsche AG",
+        "type": "SUVs, vans & crossovers",
+        "country": "Germany"
+      }
+    ],
+    "audi": [
+      {
+        "wmi": "WA1",
+        "manufacturer": "Audi AG",
+        "type": "SUVs, vans & crossovers",
+        "country": "Germany"
+      },
+      {
+        "wmi": "WAU",
+        "manufacturer": "Audi AG",
+        "type": "Cars",
+        "country": "Germany"
+      },
+      {
+        "wmi": "WUA",
+        "manufacturer": "Audi Sport GmbH",
+        "type": "Cars",
+        "country": "Germany"
+      }
+    ],
+    "volkswagen": [
+      {
+        "wmi": "1V2",
+        "manufacturer": "Volkswagen Group of America, Inc.",
+        "type": "SUVs, vans & crossovers",
+        "country": "United States"
+      },
+      {
+        "wmi": "1VW",
+        "manufacturer": "Volkswagen Group of America, Inc.",
+        "type": "Cars",
+        "country": "United States"
+      },
+      {
+        "wmi": "3VV",
+        "manufacturer": "Volkswagen De Mexico Sa De Cv",
+        "type": "SUVs, vans & crossovers",
+        "country": "Mexico"
+      },
+      {
+        "wmi": "3VW",
+        "manufacturer": "Volkswagen De Mexico Sa De Cv",
+        "type": "Cars",
+        "country": "Mexico"
+      },
+      {
+        "wmi": "WVG",
+        "manufacturer": "Volkswagen AG",
+        "type": "SUVs, vans & crossovers",
+        "country": "Germany"
+      },
+      {
+        "wmi": "WVW",
+        "manufacturer": "Volkswagen AG",
+        "type": "Cars",
+        "country": "Germany"
+      }
+    ],
+    "mazda": [
+      {
+        "wmi": "1YV",
+        "manufacturer": "Auto Alliance International, USA",
+        "type": "Cars",
+        "country": "United States"
+      },
+      {
+        "wmi": "3MV",
+        "manufacturer": "Mazda Motor Manufacturing De Mexico S.A. De C.V.",
+        "type": "SUVs, vans & crossovers",
+        "country": "Mexico"
+      },
+      {
+        "wmi": "3MZ",
+        "manufacturer": "Mazda Motor Manufacturing De Mexico S.A. De C.V.",
+        "type": "Cars",
+        "country": "Mexico"
+      },
+      {
+        "wmi": "JM1",
+        "manufacturer": "Mazda Motor Corporation",
+        "type": "Cars",
+        "country": "Japan"
+      },
+      {
+        "wmi": "JM3",
+        "manufacturer": "Mazda Motor Corporation",
+        "type": "SUVs, vans & crossovers",
+        "country": "Japan"
+      }
+    ],
+    "kia": [
+      {
+        "wmi": "3KP",
+        "manufacturer": "Kia Mexico S.A. De C.V.",
+        "type": "Cars",
+        "country": "Mexico"
+      },
+      {
+        "wmi": "5XX",
+        "manufacturer": "Kia Georgia, Inc",
+        "type": "Cars",
+        "country": "United States"
+      },
+      {
+        "wmi": "5XY",
+        "manufacturer": "Kia Georgia, Inc",
+        "type": "SUVs, vans & crossovers",
+        "country": "United States"
+      },
+      {
+        "wmi": "KNA",
+        "manufacturer": "Kia Corporation",
+        "type": "Cars",
+        "country": "South Korea"
+      },
+      {
+        "wmi": "KND",
+        "manufacturer": "Kia Corporation",
+        "type": "SUVs, vans & crossovers",
+        "country": "South Korea"
+      }
+    ],
+    "hyundai": [
+      {
+        "wmi": "5NM",
+        "manufacturer": "Hyundai Motor Manufacturing Alabama LLC (Hmma)",
+        "type": "SUVs, vans & crossovers",
+        "country": "United States"
+      },
+      {
+        "wmi": "5NP",
+        "manufacturer": "Hyundai-Kia America Technical Center Inc (Hatci)",
+        "type": "Cars",
+        "country": "United States"
+      },
+      {
+        "wmi": "5NT",
+        "manufacturer": "Hyundai Motor Manufacturing Alabama LLC (Hmma)",
+        "type": "Trucks",
+        "country": "United States"
+      },
+      {
+        "wmi": "KM8",
+        "manufacturer": "Hyundai Motor Co",
+        "type": "SUVs, vans & crossovers",
+        "country": "South Korea"
+      },
+      {
+        "wmi": "KMH",
+        "manufacturer": "Hyundai Motor Co",
+        "type": "Cars",
+        "country": "South Korea"
+      }
+    ],
+    "volvo": [
+      {
+        "wmi": "YV1",
+        "manufacturer": "Volvo Car Corporation",
+        "type": "Cars",
+        "country": "Sweden"
+      },
+      {
+        "wmi": "YV4",
+        "manufacturer": "Volvo Car Corporation",
+        "type": "SUVs, vans & crossovers",
+        "country": "Sweden"
+      },
+      {
+        "wmi": "7JR",
+        "manufacturer": "Volvo Car USA, LLC",
+        "type": "Cars",
+        "country": "United States"
+      },
+      {
+        "wmi": "7JD",
+        "manufacturer": "Volvo Car USA, LLC",
+        "type": "SUVs, vans & crossovers",
+        "country": "United States"
+      },
+      {
+        "wmi": "LVY",
+        "manufacturer": "Daqing Volvo Car Manufacturing Co., Ltd.",
+        "type": "Cars",
+        "country": "China"
+      },
+      {
+        "wmi": "LYV",
+        "manufacturer": "Daqing Volvo Car Manufacturing Co., Ltd.",
+        "type": "SUVs, vans & crossovers",
+        "country": "China"
+      }
+    ],
+    "land-rover": [
+      {
+        "wmi": "SAL",
+        "manufacturer": "Jaguar Land Rover Limited",
+        "type": "SUVs, vans & crossovers",
+        "country": "United Kingdom"
+      }
+    ],
+    "acura": [
+      {
+        "wmi": "19U",
+        "manufacturer": "American Honda Motor Co., Inc.",
+        "type": "Cars",
+        "country": "United States"
+      },
+      {
+        "wmi": "19V",
+        "manufacturer": "American Honda Motor Co., Inc.",
+        "type": "Cars",
+        "country": "United States"
+      },
+      {
+        "wmi": "5J8",
+        "manufacturer": "American Honda Motor Co., Inc.",
+        "type": "SUVs, vans & crossovers",
+        "country": "United States"
+      },
+      {
+        "wmi": "JH4",
+        "manufacturer": "Honda Motor Co., Ltd.",
+        "type": "Cars",
+        "country": "Japan"
+      },
+      {
+        "wmi": "2HN",
+        "manufacturer": "Honda of Canada Mfg.",
+        "type": "SUVs, vans & crossovers",
+        "country": "Canada"
+      }
+    ],
+    "infiniti": [
+      {
+        "wmi": "JNK",
+        "manufacturer": "Nissan Motor Co., Ltd.",
+        "type": "Cars",
+        "country": "Japan"
+      },
+      {
+        "wmi": "JNR",
+        "manufacturer": "Nissan Motor Co., Ltd.",
+        "type": "SUVs, vans & crossovers",
+        "country": "Japan"
+      },
+      {
+        "wmi": "5N1",
+        "manufacturer": "Nissan North America, Inc.",
+        "type": "SUVs, vans & crossovers",
+        "country": "United States"
+      },
+      {
+        "wmi": "3PC",
+        "manufacturer": "Nissan North America, Inc.",
+        "type": "SUVs, vans & crossovers",
+        "country": "Mexico"
+      }
+    ],
+    "lincoln": [
+      {
+        "wmi": "1LN",
+        "manufacturer": "Ford Motor Company",
+        "type": "Cars",
+        "country": "United States"
+      },
+      {
+        "wmi": "2LN",
+        "manufacturer": "Ford Motor Company of Canada",
+        "type": "Cars",
+        "country": "Canada"
+      },
+      {
+        "wmi": "3LN",
+        "manufacturer": "Ford Motor Company, Mexico",
+        "type": "Cars",
+        "country": "Mexico"
+      },
+      {
+        "wmi": "5LM",
+        "manufacturer": "Ford Motor Company",
+        "type": "SUVs, vans & crossovers",
+        "country": "United States"
+      },
+      {
+        "wmi": "2LM",
+        "manufacturer": "Ford Motor Company of Canada",
+        "type": "SUVs, vans & crossovers",
+        "country": "Canada"
+      },
+      {
+        "wmi": "5LT",
+        "manufacturer": "Ford Motor Company",
+        "type": "Trucks",
+        "country": "United States"
+      }
+    ],
+    "mini": [
+      {
+        "wmi": "WMW",
+        "manufacturer": "BMW AG",
+        "type": "Cars",
+        "country": "Germany"
+      },
+      {
+        "wmi": "WMZ",
+        "manufacturer": "BMW AG",
+        "type": "SUVs, vans & crossovers",
+        "country": "Germany"
+      }
+    ],
+    "rivian": [
+      {
+        "wmi": "7FC",
+        "manufacturer": "Rivian Automotive LLC",
+        "type": "Trucks",
+        "country": "United States"
+      },
+      {
+        "wmi": "7PD",
+        "manufacturer": "Rivian Automotive LLC",
+        "type": "SUVs, vans & crossovers",
+        "country": "United States"
+      }
+    ],
+    "chrysler": [
+      {
+        "wmi": "1C3",
+        "manufacturer": "FCA US LLC",
+        "type": "Cars",
+        "country": "United States"
+      },
+      {
+        "wmi": "1C4",
+        "manufacturer": "FCA US LLC",
+        "type": "SUVs, vans & crossovers",
+        "country": "United States"
+      },
+      {
+        "wmi": "2C3",
+        "manufacturer": "FCA Canada Inc.",
+        "type": "Cars",
+        "country": "Canada"
+      },
+      {
+        "wmi": "2C4",
+        "manufacturer": "FCA Canada Inc.",
+        "type": "SUVs, vans & crossovers",
+        "country": "Canada"
+      },
+      {
+        "wmi": "3C4",
+        "manufacturer": "Chrysler De Mexico Toluca",
+        "type": "SUVs, vans & crossovers",
+        "country": "Mexico"
+      },
+      {
+        "wmi": "2A4",
+        "manufacturer": "FCA Canada Inc.",
+        "type": "SUVs, vans & crossovers",
+        "country": "Canada"
+      },
+      {
+        "wmi": "2A8",
+        "manufacturer": "FCA Canada Inc.",
+        "type": "SUVs, vans & crossovers",
+        "country": "Canada"
+      }
+    ],
+    "suzuki": [
+      {
+        "wmi": "JS2",
+        "manufacturer": "Suzuki Motor of America, Inc",
+        "type": "Cars",
+        "country": "Japan"
+      },
+      {
+        "wmi": "JS3",
+        "manufacturer": "Suzuki Motor of America, Inc",
+        "type": "SUVs, vans & crossovers",
+        "country": "Japan"
+      },
+      {
+        "wmi": "2S2",
+        "manufacturer": "Suzuki Motor of America, Inc",
+        "type": "Cars",
+        "country": "Canada"
+      },
+      {
+        "wmi": "2S3",
+        "manufacturer": "Suzuki Motor of America, Inc",
+        "type": "SUVs, vans & crossovers",
+        "country": "Canada"
+      },
+      {
+        "wmi": "KL5",
+        "manufacturer": "Suzuki Motor of America, Inc",
+        "type": "Cars",
+        "country": "South Korea"
+      }
+    ],
+    "jaguar": [
+      {
+        "wmi": "SAJ",
+        "manufacturer": "Jaguar Land Rover Limited",
+        "type": "Cars",
+        "country": "United Kingdom"
+      },
+      {
+        "wmi": "SAD",
+        "manufacturer": "Jaguar Land Rover Limited",
+        "type": "SUVs, vans & crossovers",
+        "country": "United Kingdom"
+      }
+    ],
+    "mitsubishi": [
+      {
+        "wmi": "JA3",
+        "manufacturer": "Mitsubishi Motors Corporation (MMC)",
+        "type": "Cars",
+        "country": "Japan"
+      },
+      {
+        "wmi": "JA4",
+        "manufacturer": "Mitsubishi Motors Corporation (MMC)",
+        "type": "SUVs, vans & crossovers",
+        "country": "Japan"
+      },
+      {
+        "wmi": "JA7",
+        "manufacturer": "Mitsubishi Motors Corporation (MMC)",
+        "type": "Trucks",
+        "country": "Japan"
+      },
+      {
+        "wmi": "ML3",
+        "manufacturer": "Mitsubishi Motors Corporation (MMC)",
+        "type": "Cars",
+        "country": "Thailand"
+      },
+      {
+        "wmi": "4A3",
+        "manufacturer": "Mitsubishi Motors North America",
+        "type": "Cars",
+        "country": "United States"
+      },
+      {
+        "wmi": "4A4",
+        "manufacturer": "Mitsubishi Motors North America",
+        "type": "SUVs, vans & crossovers",
+        "country": "United States"
+      }
+    ],
+    "pontiac": [
+      {
+        "wmi": "1G2",
+        "manufacturer": "General Motors LLC",
+        "type": "Cars",
+        "country": "United States"
+      },
+      {
+        "wmi": "2G2",
+        "manufacturer": "General Motors LLC",
+        "type": "Cars",
+        "country": "Canada"
+      },
+      {
+        "wmi": "3G2",
+        "manufacturer": "General Motors LLC",
+        "type": "Cars",
+        "country": "Mexico"
+      },
+      {
+        "wmi": "5Y2",
+        "manufacturer": "New United Motor Manufacturing, Inc.",
+        "type": "Cars",
+        "country": "United States"
+      },
+      {
+        "wmi": "6G2",
+        "manufacturer": "General Motors LLC",
+        "type": "Cars",
+        "country": "Australia"
+      },
+      {
+        "wmi": "KL2",
+        "manufacturer": "General Motors LLC",
+        "type": "Cars",
+        "country": "South Korea"
+      }
+    ],
+    "genesis": [
+      {
+        "wmi": "KMT",
+        "manufacturer": "Hyundai Motor Co",
+        "type": "Cars",
+        "country": "South Korea"
+      },
+      {
+        "wmi": "KMU",
+        "manufacturer": "Hyundai Motor Co",
+        "type": "SUVs, vans & crossovers",
+        "country": "South Korea"
+      },
+      {
+        "wmi": "KMH",
+        "manufacturer": "Hyundai Motor Co",
+        "type": "Cars",
+        "country": "South Korea"
+      },
+      {
+        "wmi": "5NM",
+        "manufacturer": "Hyundai Motor Manufacturing Alabama LLC (HMMA)",
+        "type": "SUVs, vans & crossovers",
+        "country": "United States"
+      }
+    ]
+  }
+}

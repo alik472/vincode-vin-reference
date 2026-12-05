@@ -1,7 +1,6 @@
 $schema: https://api.gitbook.com/gitbook-docs.yaml
-version: 1
 site:
-  title: "VinCode Open VIN & Auction Reference"
+  title: VinCode Open VIN & Auction Reference
   structure:
     - type: space
       key: vincode-docs
